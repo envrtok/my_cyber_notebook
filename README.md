@@ -13,8 +13,12 @@ Notların bir kısmı Türkçe, bir kısmı İngilizce; çoğu TryHackMe ve benz
 
 <!-- INDEX:START -->
 
-![Notlar](https://img.shields.io/badge/notlar-101-0f766e?style=flat-square)
+![Notlar](https://img.shields.io/badge/notlar-102-0f766e?style=flat-square)
 
+
+### 📂 00 · INBOX <sub>(1)</sub>
+
+- [Redis](<00_INBOX/Redis.md>)
 
 ### 📂 01 · MINDSET & RESOURCES <sub>(6)</sub>
 
